@@ -29,7 +29,8 @@
       "type": "string",
       "default": "",
       "title": "API key",
-      "description": "API key from WeatherAPI.com (required if WeatherAPI is selected).",
+      "description": "Needed for WeatherAPI.",
+      "help": "The API key from WeatherAPI.com. Required if WeatherAPI is selected.",
       "format": "password",
       "show_if": {
         "provider": [
@@ -41,7 +42,8 @@
       "type": "string",
       "default": "",
       "title": "API key",
-      "description": "API key from OpenWeatherMap (required if OpenWeatherMap is selected).",
+      "description": "Needed for OpenWeather.",
+      "help": "The API key from OpenWeatherMap. Required if OpenWeather is selected.",
       "format": "password",
       "show_if": {
         "provider": [
@@ -94,7 +96,7 @@
         "combined"
       ],
       "title": "Forecast type",
-      "description": "Select forecast data: daily (upcoming days), hourly (upcoming hours), or combined (both today's hours and upcoming days).",
+      "help": "Daily shows the upcoming days. Hourly shows the upcoming hours. Combined shows both today's hours and the upcoming days.",
       "show_if": {
         "show_forecast": [
           true
@@ -114,7 +116,7 @@
         "vertical"
       ],
       "title": "Look",
-      "description": "Select the visual style: horizontal (wider grid timeline/columns) or vertical (original list/rows).",
+      "help": "Columns is the wider grid, a timeline in columns. Rows is the original list, one row for each hour or day.",
       "enum_titles": [
         "Columns",
         "Rows"
@@ -134,7 +136,7 @@
         "Off"
       ],
       "title": "Weather warnings",
-      "description": "Weather warnings for your location, under the current weather.",
+      "description": "Warnings for your location, under the weather.",
       "help": "From SMHI and WeatherAPI; Open-Meteo and OpenWeather have none. Messages are SMHI's calmer notices, such as a risk of water shortage.",
       "show_if": {
         "provider": [
@@ -165,7 +167,7 @@
       "type": "string",
       "default": "",
       "title": "Outdoor temperature from",
-      "description": "Use your own outdoor temperature, sent as a public event by another module.",
+      "description": "Use your own outdoor temperature from another module.",
       "help": "The public event of a module that sends your own outdoor temperature, such as mirrordash_homeassistant.sensor.outdoor_temperature. It must send {\"value\": 3.4, \"unit\": \"°C\"}. Replaces the provider's current temperature while readings arrive; after 10 minutes without one the provider's comes back. Empty: off.",
       "pattern": "([A-Za-z0-9_]+\\.[A-Za-z0-9_.:-]{1,100})?",
       "pattern_message": "An event name: a module's package name, a dot and the event, such as mirrordash_homeassistant.sensor.outdoor_temperature",
@@ -175,7 +177,7 @@
       "type": "string",
       "default": "",
       "title": "Outdoor humidity from",
-      "description": "Use your own outdoor humidity, sent as a public event by another module.",
+      "description": "Use your own outdoor humidity from another module.",
       "help": "The public event of a module that sends your own outdoor humidity, such as mirrordash_homeassistant.sensor.outdoor_humidity. It must send {\"value\": 82, \"unit\": \"%\"}. Shown with the current details while readings arrive; after 10 minutes without one it disappears. Empty: off.",
       "pattern": "([A-Za-z0-9_]+\\.[A-Za-z0-9_.:-]{1,100})?",
       "pattern_message": "An event name: a module's package name, a dot and the event, such as mirrordash_homeassistant.sensor.outdoor_humidity",
@@ -185,7 +187,8 @@
       "type": "integer",
       "default": 900,
       "title": "Update interval",
-      "description": "Time to wait between data refreshes (15 minutes recommended).",
+      "description": "Time between data refreshes.",
+      "help": "15 minutes (900 seconds) is recommended.",
       "unit": "s"
     }
   },
