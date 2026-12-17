@@ -42,8 +42,8 @@
       "type": "string",
       "default": "",
       "title": "API key",
-      "description": "Needed for OpenWeather.",
-      "help": "The API key from OpenWeatherMap. Required if OpenWeather is selected.",
+      "description": "Needed for OpenWeatherMap.",
+      "help": "The API key from OpenWeatherMap. Required if OpenWeatherMap is selected.",
       "format": "password",
       "show_if": {
         "provider": [
